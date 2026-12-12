@@ -28,7 +28,7 @@ Main tools: `add_footage`, `list_footage`, `edit_cost`, `create_edit`, `edit_sta
 
 ## Current version
 
-The newest copy of the skill, with current models and prices, is always at https://renderhour.com/skills/renderhour-video-editing/SKILL.md. If the two differ, the one on the site is right.
+The newest copy of the skill, with current models and prices, is always at https://renderhour.com/skills/renderhour-video-editing/SKILL.md. This repository copies it once a day; if the two differ, the one on the site is right.
 
 Docs: https://renderhour.com/developers · Support: team@renderhour.com
 
